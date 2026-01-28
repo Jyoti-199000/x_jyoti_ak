@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>💖 Congratulations 💖</title>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: radial-gradient(circle at top, #ff9a9e, #fad0c4);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Segoe UI', sans-serif;
+      overflow: hidden;
+    }
+
+    .container {
+      background: white;
+      padding: 35px;
+      border-radius: 30px;
+      text-align: center;
+      width: 380px;
+      box-shadow: 0 25px 60px rgba(0,0,0,0.3);
+      animation: popIn 1s ease;
+      position: relative;
+      z-index: 2;
+    }
+
+    @keyframes popIn {
+      from { transform: scale(0.7); opacity: 0; }
+      to   { transform: scale(1); opacity: 1; }
+    }
+
+    h1 {
+      color: #ff4d6d;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: #444;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    .photo {
+      margin: 20px 0;
+    }
+
+    .photo img {
+      width: 100%;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+      animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+      from { box-shadow: 0 0 15px rgba(255,77,109,0.4); }
+      to   { box-shadow: 0 0 35px rgba(255,77,109,0.8); }
+    }
+
+    .final-text {
+      margin-top: 15px;
+      font-size: 16px;
+      color: #ff4d6d;
+      font-weight: 600;
+    }
+
+    /* floating hearts */
+    .heart {
+      position: absolute;
+      bottom: -20px;
+      font-size: 20px;
+      animation: floatUp linear infinite;
+      opacity: 0.8;
+    }
+
+    @keyframes floatUp {
+      from {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+      }
+      to {
+        transform: translateY(-120vh) scale(1.5);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Floating hearts -->
+  <script>
+    function createHeart() {
+      const heart = document.createElement("div");
+      heart.classList.add("heart");
+      heart.innerHTML = "💓";
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.animationDuration = (3 + Math.random() * 3) + "s";
+      document.body.appendChild(heart);
+
+      setTimeout(() => {
+        heart.remove();
+      }, 6000);
+    }
+
+    setInterval(createHeart, 300);
+  </script>
+
+  <div class="container">
+    <h1>🎉 Congratulations 🎉</h1>
+
+    <p>
+      Looks like something beautiful just started ✨<br>
+      And I’m really happy it’s with you.
+    </p>
+
+    <div class="photo">
+      <!-- 🔴 REPLACE IMAGE BELOW WITH YOUR OWN -->
+      <img src="propose.jpg.jpeg" alt="Us 💖">
+    </div>
+
+    <div class="final-text">
+      Congratulations…<br>
+      now you are mine 💓
+    </div>
+  </div>
+
+</body>
+</html>

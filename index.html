@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hey 👀</title>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #ff758c, #ff7eb3);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      text-align: center;
+      width: 320px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+      animation: pop 0.8s ease;
+    }
+
+    @keyframes pop {
+      from { transform: scale(0.8); opacity: 0; }
+      to   { transform: scale(1); opacity: 1; }
+    }
+
+    h2 {
+      color: #ff4d6d;
+    }
+
+    p {
+      color: #444;
+      font-size: 15px;
+    }
+
+    button {
+      padding: 10px 22px;
+      border: none;
+      border-radius: 20px;
+      font-size: 15px;
+      cursor: pointer;
+      margin: 10px;
+    }
+
+    #yes {
+      background: #ff4d6d;
+      color: white;
+    }
+
+    #no {
+      background: #e0e0e0;
+      color: #333;
+    }
+
+    #noMsg {
+      display: none;
+      margin-top: 15px;
+      color: #ff4d6d;
+      font-size: 14px;
+      animation: fade 0.6s ease;
+    }
+
+    @keyframes fade {
+      from { opacity: 0; }
+      to   { opacity: 1; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+    <h2>Hey 👋</h2>
+    <p>
+      Ek big surprise tuhmara intezar kar raha hai<br>
+      Kya kehete ho , accept karogi ? 🙂
+    </p>
+
+    <button id="yes" onclick="nextPage()">Maybe 😉</button>
+    <button id="no" onclick="noClick()">No 🙄</button>
+
+    <div id="noMsg">
+      Please don’t say no 🙂<br>
+      just hear me once
+    </div>
+  </div>
+
+  <script>
+    function nextPage() {
+      window.location.href = "index.html1.html";
+    }
+
+    function noClick() {
+      document.getElementById("noMsg").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>

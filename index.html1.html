@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>One more step 🙂</title>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #232526, #414345);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Segoe UI', sans-serif;
+      color: white;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.12);
+      padding: 30px;
+      border-radius: 20px;
+      text-align: center;
+      width: 330px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+      animation: fadeIn 1s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    p {
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    button {
+      padding: 10px 22px;
+      border: none;
+      border-radius: 20px;
+      font-size: 15px;
+      cursor: pointer;
+      margin: 10px;
+    }
+
+    #yes {
+      background: #ff4d6d;
+      color: white;
+    }
+
+    #no {
+      background: #e0e0e0;
+      color: #333;
+    }
+
+    #msg {
+      margin-top: 15px;
+      font-size: 14px;
+      display: none;
+      animation: fade 0.6s ease;
+    }
+
+    @keyframes fade {
+      from { opacity: 0; }
+      to   { opacity: 1; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+    <p>
+      Jab <b>“maybe”</b> bola hai,<br>
+      toh lagta hai thoda aage bhi badhna chahiye 🙂<br><br>
+      Bura toh nahi manogi…<br>
+      <b>ek baat bolun?</b>
+    </p>
+
+    <button id="yes" onclick="yesClick()">Yes 😊</button>
+    <button id="no" onclick="noClick()">No 🙃</button>
+
+    <div id="msg"></div>
+  </div>
+
+  <script>
+    function yesClick() {
+      window.location.href = "index2.html";
+    }
+
+    function noClick() {
+      const msg = document.getElementById("msg");
+      msg.style.display = "block";
+      msg.style.color = "#ffb3c1";
+      msg.innerHTML = "Please dont say no <br>🥹.";
+    }
+  </script>
+
+</body>
+</html>
